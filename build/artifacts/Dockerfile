@@ -1,4 +1,4 @@
-FROM simplifierag/simplifier-assembly:main_0.1.0 AS build
+FROM simplifierag/simplifier-assembly:graal25_2.0.10 AS build
 WORKDIR /build
 COPY . /build/
 RUN sbt assembly
