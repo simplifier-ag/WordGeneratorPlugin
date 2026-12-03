@@ -1,10 +1,10 @@
 ThisBuild / organization := "io.simplifier"
 ThisBuild / version := sys.env.get("VERSION").getOrElse("NA")
-ThisBuild / scalaVersion := "2.12.20"
+ThisBuild / scalaVersion := "2.12.21"
 
 ThisBuild / useCoursier := true
 
-ThisBuild / libraryDependencySchemes += "org.scala-lang.modules" %% "scala-xml" % VersionScheme.Always
+ThisBuild / libraryDependencySchemes += "org.scala-lang.modules" %% "scala-xml" % "always"
 
 lazy val wordGeneratorPlugin = (project in file("."))
   .settings(
@@ -21,7 +21,7 @@ lazy val wordGeneratorPlugin = (project in file("."))
       "org.scalatest"           %% "scalatest"                            % "3.0.4"  % "test" withSources() withJavadoc(),
       "org.mockito"             %% "mockito-scala"                        % "1.17.7" % Test,
       "fr.opensagres.xdocreport" % "fr.opensagres.poi.xwpf.converter.pdf" % "2.0.2"           withSources() withJavadoc(),
-      "io.github.simplifier-ag" %% "simplifier-plugin-base"               % "1.0.4"           withSources()
+      "io.github.simplifierio"  %% "simplifier-plugin-base"               % "2.0.3"           withSources()
     )
   )
 
